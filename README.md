@@ -33,7 +33,7 @@ This project demonstrates LED blinking using the PIC16F877A microcontroller. The
 **Project Files**
 
 - "Source_Code/led_blink.c" – Embedded C source code
-- "Circuit_Diagram/circuit_diagram.png" – Circuit schematic
+- "Circuit_Diagram/Led_Blink.png" – Circuit schematic
 - "Images/hardware.jpg" – Project hardware photograph
 
 **Applications**
