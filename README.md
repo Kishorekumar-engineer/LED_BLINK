@@ -26,15 +26,14 @@ This project demonstrates LED blinking using the PIC16F877A microcontroller. The
 4. Set RB0 LOW to turn OFF the LED.
 5. Repeat the process continuously.
 
-**Expected Output**
-
-  The LED turns ON for one second and OFF for one second continuously.
+**Simulation Results**
+The project was compiled in MPLAB X IDE and simulated in Proteus.
 
 **Project Files**
 
 - "Source_Code/led_blink.c" – Embedded C source code
-- "Circuit_Diagram/Led_Blink.png" – Circuit schematic
-- "Images/hardware.jpg" – Project hardware photograph
+- "Circuit_Diagram/LED_BLINK.png" – Circuit schematic
+- "Simulation/LED_ON.PNG & LED_OFF.PNG - Simulation Output
 
 **Applications**
 
@@ -44,6 +43,19 @@ This project demonstrates LED blinking using the PIC16F877A microcontroller. The
 
 ## Circuit Diagram
 
-![PIC16F877A LED Blinking Circuit](Circuit_Diagram/Led_Blink.png)
+![PIC16F877A LED Blinking Circuit](Circuit_Diagram/LED_BLINK.png)
 
+## LED ON
+![PIC16F877A LED Blinking Circuit](Simulation/LED_ON.png)
+
+## LED OFF
+![PIC16F877A LED Blinking Circuit](Simulation/LED_OFF.png)
+
+**Skills Demonstrated**
+
+- PIC16F877A microcontroller
+- Embedded C programming
+- GPIO configuration
+- Digital input/output operations
+- Microcontroller simulation
 
