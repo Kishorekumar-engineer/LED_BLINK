@@ -42,3 +42,7 @@ This project demonstrates LED blinking using the PIC16F877A microcontroller. The
 2. Understanding digital output operations
 3. Beginner-level PIC microcontroller programming
 
+## Circuit Diagram
+
+![PIC16F877A LED Blinking Circuit](circuit_diagram.png)
+
