@@ -6,12 +6,12 @@ This project demonstrates LED blinking using the PIC16F877A microcontroller. The
 
 **Components Required**
 
-1. PIC16F877A Microcontroller
-2. LED
-3. 220–330 Ω resistor
-4. 20 MHz crystal oscillator
-5. 5V DC power supply
-6. Breadboard and connecting wires
+- PIC16F877A Microcontroller
+- LED
+- 220–330 Ω resistor
+- 20 MHz crystal oscillator
+- 5V DC power supply
+- Breadboard and connecting wires
 
 **Software Requirements**
 
