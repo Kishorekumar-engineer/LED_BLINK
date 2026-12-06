@@ -44,6 +44,6 @@ This project demonstrates LED blinking using the PIC16F877A microcontroller. The
 
 ## Circuit Diagram
 
-![LED_BLINK][Circuit_Diagram](Led_Blink.png)
+![PIC16F877A LED Blinking Circuit](Circuit_Diagram/Led_Blink.png)
 
 
